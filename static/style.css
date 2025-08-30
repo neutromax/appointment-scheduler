@@ -1,0 +1,17 @@
+/* These styles are mostly handled by Tailwind now — can be removed if not needed */
+body {
+  font-family: sans-serif;
+  background: #f0f4f8; /* Tailwind handles with class */
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
